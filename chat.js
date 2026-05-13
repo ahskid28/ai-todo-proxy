@@ -1,4 +1,4 @@
-export default async function handler(req, res) {
+module.exports = async (req, res) => {
 
   if(req.method !== "POST") {
 
@@ -56,9 +56,7 @@ export default async function handler(req, res) {
   catch(error) {
 
     res.status(500).json({
-
-      error:
-        error.message
+      error: error.message
     });
   }
-}
+};
